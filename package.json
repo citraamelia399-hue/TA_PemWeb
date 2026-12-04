@@ -1,0 +1,11 @@
+{
+  "name": "ta-pemweb",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:frontend": "pnpm --dir frontend dev",
+    "dev:backend": "pnpm --dir backend dev",
+    "build": "pnpm --dir frontend build"
+  }
+}
+
