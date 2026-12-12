@@ -1,15 +1,17 @@
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "backend",
-	"main": "src/index.ts",
-	"compatibility_date": "2026-12-04",
-	"d1_databases": [
-		{
-			"binding": "arisan_sembako_mama",
-			"database_name": "arisan-sembako-mama",
-			"database_id": "7ee09b15-0eaf-4b38-a585-1f6a0b14c7be"
-		}
-	]
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "d1_databases": [
+    {
+      "binding": "arisan_sembako_mama",
+      "database_name": "arisan-sembako-mama",
+      "database_id": "7ee09b15-0eaf-4b38-a585-1f6a0b14c7be",
+	  "migrations_dir": "../migrations"
+    }
+  ]
+}
 	// "compatibility_flags": [
 	//   "nodejs_compat"
 	// ],
@@ -42,4 +44,3 @@
 	//   "enabled": true,
 	//   "head_sampling_rate": 1
 	// }
-}
