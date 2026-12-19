@@ -2,10 +2,31 @@
   "name": "ta-pemweb",
   "private": true,
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
-    "dev:frontend": "pnpm --dir frontend dev",
-    "dev:backend": "pnpm --dir backend dev",
-    "build": "pnpm --dir frontend build"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && wrangler deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.16",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.0.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "@vue/tsconfig": "^0.9.1",
+    "dotenv": "^18.0.10",
+    "drizzle-kit": "^0.31.11",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.0",
+    "vue-tsc": "^2.2.0",
+    "wrangler": "^4.110.0"
   }
 }
-

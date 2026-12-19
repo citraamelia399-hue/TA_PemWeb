@@ -2,7 +2,7 @@ import 'dotenv/config'
 import { defineConfig } from 'drizzle-kit'
 
 export default defineConfig({
-  schema: './src/db/schema.ts',
+  schema: './server/db/schema.ts',
   out: '../migrations',
   dialect: 'sqlite',
   driver: 'd1-http',
