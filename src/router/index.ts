@@ -1,11 +1,12 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import ClientHome from '../views/ClientHome.vue'
 import AdminLogin from '../views/AdminLogin.vue'
 import AdminDashboard from '../views/AdminDashboard.vue'
 
 const router = createRouter({
   history: createWebHistory(),
   routes: [
-    { path: '/', redirect: '/admin/login' },
+    { path: '/', name: 'ClientHome', component: ClientHome },
     { path: '/admin/login', name: 'AdminLogin', component: AdminLogin },
     {
       path: '/admin/dashboard',
